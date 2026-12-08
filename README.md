@@ -2,8 +2,8 @@
 
 **Investigating revenue drivers, customer contribution, product profitability, and operational performance to uncover business opportunities and support data-driven decisions using Microsoft Power BI.**
 
-**[<img width="1451" height="823" alt="Overvew page" src="https://github.com/user-attachments/assets/b83a5778-0c3a-4be5-b501-c63c4ba07dba" />
-] 
+**[<img width="1331" height="777" alt="Screenshot 2026-12-07 004629" src="https://github.com/user-attachments/assets/cdb24400-58d0-4e2a-8609-c59a48784195" />]
+
 ---
 
 ## Project Overview
@@ -189,11 +189,8 @@ These recommendations identify opportunities for further analysis rather than as
 - Detailed performance analytics.
 - Business findings and recommendations.
 
-**[<img width="1451" height="823" alt="Overvew page" src="https://github.com/user-attachments/assets/b83a5778-0c3a-4be5-b501-c63c4ba07dba" />
-] 
+**[<img width="1317" height="767" alt="Screenshot 2026-12-07 004550" src="https://github.com/user-attachments/assets/a96bd48a-887a-446f-8af7-890e9505eace" />
 
-[<img width="1408" height="782" alt="Perfomance page" src="https://github.com/user-attachments/assets/c7a661be-82ff-450d-832a-bada1c8f277c" />
-]**
 
 
 ---
